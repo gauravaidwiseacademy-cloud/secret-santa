@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>A Secret Santa, just for you</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="snow" aria-hidden="true"></div>
+
+  <main>
+    <header>
+      <div class="santa" aria-hidden="true">🎅</div>
+      <h1 id="greeting"></h1>
+      <p>One gift for every year of us. Open them in order, no peeking!</p>
+      <p id="progress" class="progress"></p>
+    </header>
+
+    <section id="gifts" class="gifts"></section>
+
+    <section id="final" class="final" hidden>
+      <h2>One last letter 💌</h2>
+      <p id="letter"></p>
+      <p id="signature" class="signature"></p>
+      <p id="song-title" hidden></p>
+      <audio id="final-audio" controls preload="metadata" hidden></audio>
+    </section>
+
+    <button id="reset" class="link">Wrap all the gifts again</button>
+  </main>
+
+  <div id="modal" class="modal" hidden>
+    <div class="card" role="dialog" aria-modal="true" aria-labelledby="m-title">
+      <button id="close" class="close" aria-label="Close">✕</button>
+      <h2 id="m-title"></h2>
+      <p id="m-santa" class="santa-note"></p>
+      <div id="m-game"></div>
+      <div id="m-reward" class="reward" hidden>
+        <div id="m-album" hidden>
+          <img id="m-photo" alt="">
+          <div id="m-line" class="photo-line"></div>
+          <div id="m-nav">
+            <button id="m-prev" class="btn" aria-label="Previous photo">‹</button>
+            <span id="m-count"></span>
+            <button id="m-next" class="btn" aria-label="Next photo">›</button>
+          </div>
+        </div>
+        <figure id="m-polaroid" class="polaroid" hidden><div aria-hidden="true">🤍</div><figcaption id="m-caption"></figcaption></figure>
+        <p id="m-message"></p>
+        <audio id="m-audio" controls preload="metadata" hidden></audio>
+        <button id="m-done" class="btn">Back to the tree 🎄</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="content.js"></script>
+  <script src="script.js"></script>
+  <script src="music.js"></script>
+</body>
+</html>
